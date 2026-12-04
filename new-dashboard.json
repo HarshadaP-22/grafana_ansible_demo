@@ -63,50 +63,13 @@
           "description": "",
           "id": 1,
           "links": [],
-          "title": "New panel",
+          "title": "",
           "vizConfig": {
-            "group": "timeseries",
+            "group": "marcusolsson-dynamictext-panel",
             "kind": "VizConfig",
             "spec": {
               "fieldConfig": {
                 "defaults": {
-                  "color": {
-                    "mode": "palette-classic"
-                  },
-                  "custom": {
-                    "axisBorderShow": false,
-                    "axisCenteredZero": false,
-                    "axisColorMode": "text",
-                    "axisLabel": "",
-                    "axisPlacement": "auto",
-                    "barAlignment": 0,
-                    "barWidthFactor": 0.6,
-                    "drawStyle": "line",
-                    "fillOpacity": 0,
-                    "gradientMode": "none",
-                    "hideFrom": {
-                      "legend": false,
-                      "tooltip": false,
-                      "viz": false
-                    },
-                    "insertNulls": false,
-                    "lineInterpolation": "linear",
-                    "lineWidth": 1,
-                    "pointSize": 5,
-                    "scaleDistribution": {
-                      "type": "linear"
-                    },
-                    "showPoints": "auto",
-                    "showValues": false,
-                    "spanNulls": false,
-                    "stacking": {
-                      "group": "A",
-                      "mode": "none"
-                    },
-                    "thresholdsStyle": {
-                      "mode": "off"
-                    }
-                  },
                   "thresholds": {
                     "mode": "absolute",
                     "steps": [
@@ -124,26 +87,27 @@
                 "overrides": []
               },
               "options": {
-                "annotations": {
-                  "clustering": -1,
-                  "multiLane": false
+                "afterRender": "",
+                "content": "\u003cdiv class=\"app-header\"\u003e\n\n  \u003c!-- Purple Header --\u003e\n  \u003cdiv class=\"brand-bar\"\u003e\n    \u003cspan class=\"brand-name\"\u003eaccenture\u003c/span\u003e\n    \u003cspan class=\"brand-dot\"\u003e•\u003c/span\u003e\n    \u003cspan class=\"platform-name\"\u003eObservability Platform\u003c/span\u003e\n  \u003c/div\u003e\n\n  \u003c!-- Breadcrumb --\u003e\n  \u003cdiv class=\"breadcrumb\"\u003e\n    \u003cspan class=\"breadcrumb-home\"\u003eHOMEPAGE\u003c/span\u003e\n    \u003cspan class=\"breadcrumb-separator\"\u003e/\u003c/span\u003e\n    \u003cspan class=\"breadcrumb-current\"\u003eCDISY APPLICATION\u003c/span\u003e\n  \u003c/div\u003e\n\n\u003c/div\u003e",
+                "contentPartials": [],
+                "defaultContent": "The query didn't return any results.",
+                "editor": {
+                  "format": "auto",
+                  "language": "html"
                 },
-                "legend": {
-                  "calcs": [],
-                  "displayMode": "list",
-                  "enableFacetedFilter": false,
-                  "overflow": "ellipsis",
-                  "placement": "bottom",
-                  "showLegend": true
-                },
-                "tooltip": {
-                  "hideZeros": false,
-                  "mode": "single",
-                  "sort": "none"
-                }
+                "editors": [
+                  "helpers",
+                  "styles"
+                ],
+                "externalStyles": [],
+                "helpers": "",
+                "renderMode": "allRows",
+                "status": "A-series",
+                "styles": ".app-header {\r\n  width: 100%;\r\n  box-sizing: border-box;\r\n  font-family: Arial, Helvetica, sans-serif;\r\n}\r\n\r\n/* =====================================\r\n   PURPLE HEADER\r\n   ===================================== */\r\n\r\n.brand-bar {\r\n  height: 51px;\r\n  width: 100%;\r\n  box-sizing: border-box;\r\n\r\n  display: flex;\r\n  align-items: center;\r\n\r\n  padding: 0 20px;\r\n\r\n  border-radius: 11px;\r\n\r\n  background: linear-gradient(\r\n    100deg,\r\n    #8a00e6 0%,\r\n    #a800eb 45%,\r\n    #bc3cff 100%\r\n  );\r\n\r\n  color: #ffffff;\r\n}\r\n\r\n\r\n/* Accenture text */\r\n\r\n.brand-name {\r\n  font-size: 18px;\r\n  font-weight: 700;\r\n  line-height: 1;\r\n}\r\n\r\n\r\n/* White dot */\r\n\r\n.brand-dot {\r\n  font-size: 20px;\r\n  font-weight: 700;\r\n\r\n  margin-left: 7px;\r\n  margin-right: 7px;\r\n\r\n  line-height: 1;\r\n}\r\n\r\n\r\n/* Observability Platform */\r\n\r\n.platform-name {\r\n  font-size: 16px;\r\n  font-weight: 600;\r\n}\r\n\r\n\r\n/* =====================================\r\n   BREADCRUMB AREA\r\n   ===================================== */\r\n\r\n.breadcrumb {\r\n  display: flex;\r\n  align-items: center;\r\n\r\n  margin-top: 13px;\r\n\r\n  height: 28px;\r\n\r\n  background: #f1f1f1;\r\n  border-radius: 16px;\r\n\r\n  width: fit-content;\r\n\r\n  padding: 0 10px;\r\n}\r\n\r\n\r\n/* Homepage */\r\n\r\n.breadcrumb-home {\r\n  font-size: 10px;\r\n  font-weight: 600;\r\n  color: #222222;\r\n\r\n  padding-right: 8px;\r\n}\r\n\r\n\r\n/* Slash */\r\n\r\n.breadcrumb-separator {\r\n  font-size: 11px;\r\n  font-weight: 600;\r\n\r\n  color: #777777;\r\n\r\n  padding-right: 7px;\r\n}\r\n\r\n\r\n/* Current Page */\r\n\r\n.breadcrumb-current {\r\n  font-size: 10px;\r\n  font-weight: 600;\r\n\r\n  color: #51459b;\r\n\r\n  padding-right: 3px;\r\n}",
+                "wrap": true
               }
             },
-            "version": "13.1.0"
+            "version": "6.3.1"
           }
         }
       }
@@ -156,6 +120,7 @@
             "kind": "RowsLayoutRow",
             "spec": {
               "collapse": false,
+              "hideHeader": true,
               "layout": {
                 "kind": "GridLayout",
                 "spec": {
@@ -167,8 +132,8 @@
                           "kind": "ElementReference",
                           "name": "panel-1"
                         },
-                        "height": 2,
-                        "width": 23,
+                        "height": 5,
+                        "width": 24,
                         "x": 0,
                         "y": 0
                       }
