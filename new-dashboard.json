@@ -64,6 +64,7 @@
           "id": 1,
           "links": [],
           "title": "",
+          "transparent": true,
           "vizConfig": {
             "group": "marcusolsson-dynamictext-panel",
             "kind": "VizConfig",
@@ -132,7 +133,7 @@
                           "kind": "ElementReference",
                           "name": "panel-1"
                         },
-                        "height": 5,
+                        "height": 4,
                         "width": 24,
                         "x": 0,
                         "y": 0
