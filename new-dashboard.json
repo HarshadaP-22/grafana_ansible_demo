@@ -149,6 +149,7 @@
             "kind": "RowsLayoutRow",
             "spec": {
               "collapse": false,
+              "hideHeader": true,
               "layout": {
                 "kind": "TabsLayout",
                 "spec": {
@@ -162,7 +163,19 @@
                             "items": []
                           }
                         },
-                        "title": "New tab"
+                        "title": "Overview"
+                      }
+                    },
+                    {
+                      "kind": "TabsLayoutTab",
+                      "spec": {
+                        "layout": {
+                          "kind": "GridLayout",
+                          "spec": {
+                            "items": []
+                          }
+                        },
+                        "title": "Utilization"
                       }
                     }
                   ]
