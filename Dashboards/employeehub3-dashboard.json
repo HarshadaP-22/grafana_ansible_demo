@@ -205,9 +205,14 @@
                   "spec": {
                     "hidden": false,
                     "query": {
-                      "group": "",
+                      "datasource": {
+                        "name": "grafana"
+                      },
+                      "group": "datasource",
                       "kind": "DataQuery",
-                      "spec": {},
+                      "spec": {
+                        "queryType": "randomWalk"
+                      },
                       "version": "v0"
                     },
                     "refId": "A"
